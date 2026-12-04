@@ -3,6 +3,7 @@
   "model": "opus[1m]",
   "effortLevel": "xhigh",
   "tui": "fullscreen",
+  "idleCompaction": false,
   "includeCoAuthoredBy": true,
   "agentPushNotifEnabled": true,
   "skipWorkflowUsageWarning": true,
